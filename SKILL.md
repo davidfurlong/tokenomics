@@ -1,5 +1,5 @@
 ---
-name: cryptoecon-design
+name: tokenomics
 description: >
   Design robust cryptoeconomic mechanisms for Ethereum and EVM-compatible blockchains.
   Use this skill whenever the user asks about: tokenomics design, token economics,
